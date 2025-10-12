@@ -180,12 +180,12 @@ const HowItWork = () => {
             <section className="section">
                 <Video
                     poster={FinalVideo.src}
-                    url="https://www.youtube.com/watch?v=dBhIvbiX54Y"
+                    url="https://youtu.be/fCLwNqdWsYs"
                     className="md:hidden block"
                 />
                 <Video
                     poster={FinalVideoDesktop.src}
-                    url="https://www.youtube.com/watch?v=dBhIvbiX54Y"
+                    url="https://youtu.be/fCLwNqdWsYs"
                     className="hidden md:block"
                 />
                 <div className="flex justify-center items-center gap-3 flex-wrap">
