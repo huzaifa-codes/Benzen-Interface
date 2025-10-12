@@ -44,7 +44,7 @@ const Reason = () => {
                 }
             />
             <Video
-                url="https://www.youtube.com/watch?v=BMIdP0ud9jk"
+                url="https://m.youtube.com/watch?v=OuplBrmF81k"
                 poster={BenzeneVideo.src}
             />
 
