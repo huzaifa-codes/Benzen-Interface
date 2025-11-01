@@ -8,7 +8,7 @@ import Twitter from 'asset/img/twitter-white.png';
 import Link from 'next/link';
 const Footer = () => {
     return (
-        <footer className='px-2 md:py-4 md:px-10 xl:py-8 xl:px-[80px] st:px-[120px] bg-linear rounded-t-secondary hidden md:block'>
+        <footer className="max-w-[1410px] mx-auto px-2 md:py-4 md:px-10 xl:py-8 xl:px-[80px] st:px-[120px] bg-linear rounded-t-secondary hidden md:block">
             <div className='flex justify-between xl:flex-nowrap flex-wrap md:gap-3 md:flex-row flex-col lg:gap-6'>
                 <Image src={LogoWhite} alt='Bnz logo' width={176} height={64} />
                 <div>

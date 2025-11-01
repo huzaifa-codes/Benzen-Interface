@@ -1,5 +1,6 @@
 import dynamic from 'next/dynamic';
 import BnzStrangeMobile from './components/Home/BnzStrangeMobile';
+import BuyNow from './buy-now/page';
 const Reason = dynamic(() => import('./components/Home/Reason'));
 const BannerSection = dynamic(() => import('./components/Home/Banner'));
 const Chemical = dynamic(() => import('./components/Chemical'));

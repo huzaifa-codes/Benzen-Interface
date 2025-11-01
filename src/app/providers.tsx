@@ -6,7 +6,7 @@ import {
   RainbowKitProvider,
 } from "@rainbow-me/rainbowkit";
 import "@rainbow-me/rainbowkit/styles.css";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ChainId, DEFAULT_CHAIN_ID } from "constants/chain";
 import { ToastListener, ToastsProvider } from "contexts/ToastsContext";
 import { Provider } from "react-redux";
