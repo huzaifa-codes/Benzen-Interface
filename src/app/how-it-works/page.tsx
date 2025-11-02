@@ -4,12 +4,9 @@ import dynamic from 'next/dynamic'
 import Image from 'next/image'
 import { useRouter } from 'next/navigation'
 
-import Acetaminophen from 'asset/img/acetaminophen.png'
-import Aspirin from 'asset/img/aspirin.png'
 import Deflationary from 'asset/img/deflationary.png'
 import FinalVideo from 'asset/img/final-video.png'
 import FinalVideoDesktop from 'asset/img/final-video-desktop.jpeg'
-import Ibuprofen from 'asset/img/ibuprofen.png'
 import Kevlar from 'asset/img/kevlar.png'
 import Nylon from 'asset/img/nylon.png'
 import Slice from 'asset/img/Slice 1.png'
@@ -33,7 +30,7 @@ const HowItWork = () => {
     <>
       <PageTitle title="How BNZ works" />
 
-      {/* Section 1 */}
+      {/* Section 1: BNZ Concept with Chart */}
       <section className="section">
         <Article
           title={
@@ -45,60 +42,52 @@ const HowItWork = () => {
           content1={
             <article>
               <p className="desc whitespace-normal xl:w-[588px]">
-                AEs, known as Atom Economies or Atom Efficiency, is worth billions of dollars in the analgesic industry where acetaminophen (paracetamol) , ibuprofen and aspirin are sold. Maximising atom economy in reactions is vital to save money and conserve resources.
+                BNZ (Benzene) represents a deflationary model inspired by natural and industrial processes of balance and efficiency.
+                It is built around the concept of <strong>Atom Economy</strong> — maximizing the utility of every input while minimizing waste.
                 <br />
                 <br />
-                Private pharmaceutical companies benefit from high prices for health insurances in medication. When you buy from a pharmacy the majority of health insurance revenue go straight to pharmaceutical companies however pharmaceutical employees earn a fixed wage: BNZ replaces cost ineffective health insurance companies whether government based or private with a peer-to-peer technology. Therefore, removing large corporation middlemen. BNZ does not guarantee profit from the work of others but surrounds itself with a community in the pursuit of knowledge and wisdom, 100% of all profits from patents will be donated to charities that improve education. This is to highlight that BNZ is not profit sharing or profit inducing.
+                In traditional systems, inefficiency and intermediaries lead to loss of value. BNZ removes these inefficiencies using a peer-to-peer mechanism that replaces centralized middlemen.
+                It promotes knowledge, education, and innovation — not profit-sharing or speculative profit from others' work.
+                All proceeds from patented innovations will go to charities improving education and research accessibility.
               </p>
             </article>
           }
           content2={
             <article className="desc xl:w-[588px]">
-              BNZ is not a pharmaceutical. However, pharmacists do learn about benzene as part of their education, particularly in the context of organic chemistry, toxicology, and medicinal chemistry. Just to clarify what BNZ refers to; here is a table below of atom economy and number of BNZ. The atom economy analogy is linked much more to fabrics then pharmaceuticals. The more you learn about it the more you love it.
-              <br />
-              <br />
-              Benzene (BNZ) was the first aromatic structure starting a list of organic compounds termed with a cyclical (aromatic) structure. Some well-known compounds with Benzene ring functional groups include acetaminophen, ibuprofen and aspirin you can see below.
+              Benzene (BNZ) itself is not a pharmaceutical or financial product — it’s an educational and conceptual link between chemistry, materials science, and sustainable economic design.
+              The chart below represents the <strong>deflationary</strong> nature of BNZ, showing how value can be preserved through balanced reactions and efficient systems.
             </article>
           }
         />
 
-        <div className="mt-12 flex justify-center xl:justify-between items-center mb-6 xl:flex-nowrap flex-wrap xl:gap-6 gap-10">
-          <ChemicalCard title="Acetaminophen" color img={Acetaminophen} />
-          <ChemicalCard title="Ibuprofen" img={Ibuprofen} />
-          <ChemicalCard title="Aspirin" color img={Aspirin} />
-        </div>
-
-        <div className="bg-primary xl:px-[123px] rounded-secondary">
+        {/* Keep the Chart Section */}
+        <div className="bg-primary xl:px-[123px] rounded-secondary mt-12">
           <Image src={Deflationary} alt="Deflationary" className="w-full h-auto" />
         </div>
       </section>
 
-      {/* Section 2 */}
+      {/* Section 2: Benzene and Textiles */}
       <section className="section">
         <Article
           title={
             <>
-              <span className="text-primary">Benzene</span> is more then <br className="md:inline hidden" /> just pharmaceuticals
+              <span className="text-primary">Benzene</span> is related to textiles
             </>
           }
           content1={
             <article>
               <p className="desc whitespace-normal xl:w-[588px]">
-                AE, known as Atom Economies or Atom Efficiency also refers to textile fabrics such as Kevlar and Nylon. Both types of Nylon for example Nylon 6 or Nylon 6,6 fit the analogy. Nylon is a synthetic fiber used in ballistic protection as well as bags and luggage. Kevlar is a synthetic fiber used in high stress applications like army, police uniforms, and even marine composites such as sails, propellers, and hulls. (NB: Many chemicals derived from benzene, such as aniline or cyclohexane, can be involved in producing the monomers used to synthesize nylon.)
+                The connection between benzene and textiles lies in its derivatives. Compounds derived from benzene are used to produce monomers like aniline and cyclohexane,
+                which are essential for creating fibers such as <strong>Nylon</strong> and <strong>Kevlar</strong>.
                 <br />
                 <br />
-                Facts thats worth knowing is the atom economy of Nylon and Kevlar. Nylon has a higher atom economy and so wastage and price to the consumer or number of BNZ goes down, as a result, lots of atoms decrease Nylon's value. In comparison, Kevlar has a lower atom economy and so the wastage and price to the consumer or number of BNZ goes up, as a result, fewer atoms increase Kevlar's value. Therefore, Kevlar fabric is more expensive then Nylon fabric. This rule is seen throughout society in many forms including perfumes.
+                Nylon is a versatile synthetic fiber used in clothing, luggage, and high-strength materials.
+                Kevlar, on the other hand, is a high-tensile polymer used in protective armor, aerospace, and marine composites.
+                These materials show how benzene chemistry powers innovation — transforming simple aromatic structures into life-saving and high-performance products.
               </p>
             </article>
           }
-          content2={
-            <article className="desc xl:w-[588px]">
-              Expensive perfumes usually have more waste during production, which can contribute to their higher costs. High-end perfumes use rare and expensive natural ingredients, such as certain flowers, resins which require a large quantity of raw material to extract a small amount of essence.
-              <br />
-              <br />
-              For instance, it takes a significant number of roses to produce just a small amount of rose oil. Moreover, Traditional methods to extract scent such as steam distillation can be less efficient compared to synthetic methods, but they are valued for the purity and safety they bring to the scent. Put simply wastage is linked to price. As wastage increases, price increases. As wastage decreases, price decreases. And the price to the consumer is related to the amount of BNZ. If we talk about only one factor atom economy out of all the factors for fabric manufacturing: then as more atoms are in the final desired product the cheaper the price and in terms of the table, 1 million BNZ has a much higher atom economy due to it's cheaper price and so it has minimal wastage.
-            </article>
-          }
+          content2={<></>}
         />
 
         <div className="mt-12 flex justify-center xl:justify-between items-center xl:flex-nowrap flex-wrap xl:gap-6 gap-10">
@@ -131,7 +120,7 @@ const HowItWork = () => {
           Any Questions? <span className="text-primary">Find Here</span>
         </h3>
         <p className="max-w-[551px] mx-auto mb-12">
-          Find out key information about Benzene you didn&apos;t know like how it&apos;s found in forest fires, volcanoes, crude oil, gasoline, and cigarette smoke.
+          Find out key information about Benzene — including its natural presence in forest fires, volcanoes, crude oil, gasoline, and even cigarette smoke.
         </p>
         <div className="flex flex-col gap-4">
           {HOWITWORK_QUESTIONS.map((item) => (
@@ -147,9 +136,10 @@ const HowItWork = () => {
             BNZ rewards common sense
           </h3>
           <p className="text-xl font-medium lg:max-w-[782px] text-white text-center">
-            You are completely responsible for your decision making. Always read the disclaimers, don’t expect profit from the work of others, do your own research, don’t consider things as financial advice unless they’re labelled as such and take only reasonable risks.
+            You are completely responsible for your decisions. Always read disclaimers, do your own research, and never expect profit from others' work.
+            BNZ exists to promote rational thought, education, and awareness — not speculation.
           </p>
-          <Image src={Slice} alt="BNZ image" className="absolute inset-0 w-full h-full object-cover" />
+          <Image src={Slice} alt="BNZ background" className="absolute inset-0 w-full h-full object-cover" />
         </div>
       </section>
 
@@ -160,7 +150,9 @@ const HowItWork = () => {
           transaction and reaction?
         </h4>
         <p className="lg:mx-auto max-w-[703px] text-center font-normal text-base mb-10">
-          Yes, I have linked the two words as both have &quot;a step&quot; to make a reaction or transaction. BNZ has a buy and burn function, therefore, when you buy it&apos;s like a reaction with an certain atom economy. On the other hand, when you sell, you own a by-product of crude oil. As a result, there is no sell and burn function. Furthermore, when you buy it&apos;s a reaction and when you sell it&apos;s a transaction.
+          Both a transaction and a reaction involve a transformation — one economic, one chemical.
+          BNZ’s buy and burn function is like a reaction with a certain atom economy; when you buy, you participate in that reaction.
+          Selling, on the other hand, represents a transaction — an output of that system without a burn function.
         </p>
         <TransactionSocial />
       </section>
