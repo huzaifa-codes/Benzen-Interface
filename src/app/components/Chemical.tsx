@@ -7,7 +7,7 @@ import Image from 'next/image';
 const imgs = [Hexagon, Hexagon1, Hexagon2, Benzene];
 const Chemical = () => {
     return (
-        <section className='grid md:grid-cols-4 grid-cols-2 section md:gap-6 gap-[15px]'>
+        <section className='grid md:grid-cols-4 grid-cols-2 section md:gap-6 gap-[10px]'>
             {imgs.map((img) => (
                 <div
                     key={img.src}
