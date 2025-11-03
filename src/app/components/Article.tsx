@@ -13,7 +13,7 @@ const Article = ({
 }) => {
     return (
         <div>
-            <h3 className='font-bold text-[32px] md:text-[40px] leading-10'>{title}</h3>
+            <h3 className='font-bold text-[27px] sm:text-[32px] md:text-[40px] leading-10'>{title}</h3>
             <div className='my-4 md:my-12 w-full h-[2px] bg-linear'></div>
             <div
                 className={`flex gap-6 ${
