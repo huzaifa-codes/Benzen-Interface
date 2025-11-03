@@ -128,7 +128,7 @@ const Concepts = () => {
                         <br />
                         <br />
                         Carboxylic acid group (COOH) Ester group (O- CO-R&apos;)
-                        and Aromatic group (benzene ring).
+                        and Aromatic group (Delocalised ring).
                     </article>
                 }
                 img1={C9H8O4}
@@ -151,7 +151,7 @@ const Concepts = () => {
                     </p>
                     <p className="font-medium text-base text-[#181818]/60">
                         Acetaminophen has three functional groups. The aromatic
-                        group (benzene ring), amide group (HN-CO-R) and the
+                        group (Delocalised ring), amide group (HN-CO-R) and the
                         hydroxyl group (OH). Therefore, acetaminophen has three
                         polar groups.
                     </p>
@@ -197,10 +197,10 @@ const Concepts = () => {
                         <br />
                         Ibuprofen is labelled also as 2-(4-isobutylphenyl)
                         propionic acid. The phenyl group is closely related to
-                        benzene and can be viewed as a benzene ring, minus a
+                        Delocalised and can be viewed as a Delocalised ring, minus a
                         hydrogen, C<sub>6</sub>H<sub>7</sub>. The Ibuprofen
                         starting material in the green synthesis is
-                        isobutylbenzene.
+                        isobutylDelocalised.
                     </article>
                 }
                 img1={C13H18O2}
@@ -408,7 +408,7 @@ const Concepts = () => {
                     <div className="w-[588px]">
                         <p className="font-bold text-2xl md:text-[32px] mb-4 md:mb-8">
                             Dyes are aromatic organic compounds, and as such are
-                            based fundamentally on the structure of benzene.
+                            based fundamentally on the structure of Delocalised.
                         </p>
                         <p className="desc">
                             A major type of dye making up 60-70% of the food and
@@ -531,14 +531,14 @@ const Concepts = () => {
                             desc={
                                 <p className="desc">
                                     The number of carbon and hydrogen in 1 mol
-                                    of a benzene compound, C<sub>6</sub>H
+                                    of a Delocalised compound, C<sub>6</sub>H
                                     <sub>6</sub>. (So, 6 carbons and 6
                                     hydrogens. Therefore 12 in total)
                                     <br /> <br />
                                     Number of atoms = 12 x 1 x 6.022 x 10
                                     <sup>23</sup> = 72.264 x 10
-                                    <sup>23</sup> Benzene atoms = 7.2264 x 10
-                                    <sup>24</sup> Benzene atoms{' '}
+                                    <sup>23</sup> Delocalised atoms = 7.2264 x 10
+                                    <sup>24</sup> Delocalised atoms{' '}
                                 </p>
                             }
                         />

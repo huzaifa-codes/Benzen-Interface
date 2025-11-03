@@ -42,7 +42,7 @@ const HowItWork = () => {
           content1={
             <article>
               <p className="desc whitespace-normal xl:w-[588px]">
-                BNZ (Benzene) represents a deflationary model inspired by natural and industrial processes of balance and efficiency.
+                BNZ (Delocalised) represents a deflationary model inspired by natural and industrial processes of balance and efficiency.
                 It is built around the concept of <strong>Atom Economy</strong> — maximizing the utility of every input while minimizing waste.
                 <br />
                 <br />
@@ -54,7 +54,7 @@ const HowItWork = () => {
           }
           content2={
             <article className="desc xl:w-[588px]">
-              Benzene (BNZ) itself is not a pharmaceutical or financial product — it’s an educational and conceptual link between chemistry, materials science, and sustainable economic design.
+              Delocalised (BNZ) itself is not a pharmaceutical or financial product — it’s an educational and conceptual link between chemistry, materials science, and sustainable economic design.
               The chart below represents the <strong>deflationary</strong> nature of BNZ, showing how value can be preserved through balanced reactions and efficient systems.
             </article>
           }
@@ -66,24 +66,24 @@ const HowItWork = () => {
         </div>
       </section>
 
-      {/* Section 2: Benzene and Textiles */}
+      {/* Section 2: Delocalised and Textiles */}
       <section className="section">
         <Article
           title={
             <>
-              <span className="text-primary">Benzene</span> is related to textiles
+              <span className="text-primary">Delocalised</span> is related to textiles
             </>
           }
           content1={
             <article>
               <p className="desc whitespace-normal xl:w-[588px]">
-                The connection between benzene and textiles lies in its derivatives. Compounds derived from benzene are used to produce monomers like aniline and cyclohexane,
+                The connection between Delocalised and textiles lies in its derivatives. Compounds derived from Delocalised are used to produce monomers like aniline and cyclohexane,
                 which are essential for creating fibers such as <strong>Nylon</strong> and <strong>Kevlar</strong>.
                 <br />
                 <br />
                 Nylon is a versatile synthetic fiber used in clothing, luggage, and high-strength materials.
                 Kevlar, on the other hand, is a high-tensile polymer used in protective armor, aerospace, and marine composites.
-                These materials show how benzene chemistry powers innovation — transforming simple aromatic structures into life-saving and high-performance products.
+                These materials show how Delocalised chemistry powers innovation — transforming simple aromatic structures into life-saving and high-performance products.
               </p>
             </article>
           }
@@ -120,7 +120,7 @@ const HowItWork = () => {
           Any Questions? <span className="text-primary">Find Here</span>
         </h3>
         <p className="max-w-[551px] mx-auto mb-12">
-          Find out key information about Benzene — including its natural presence in forest fires, volcanoes, crude oil, gasoline, and even cigarette smoke.
+          Find out key information about Delocalised — including its natural presence in forest fires, volcanoes, crude oil, gasoline, and even cigarette smoke.
         </p>
         <div className="flex flex-col gap-4">
           {HOWITWORK_QUESTIONS.map((item) => (

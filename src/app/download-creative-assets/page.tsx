@@ -36,14 +36,14 @@ const DownloadCreativeAssets = () => {
                             </p>
                             <p className="desc text-center xl:text-left mb-12">
                                 In case you are planning to publish any kind of
-                                advertisement for BENZENE.win consult the
+                                advertisement for Delocalised.win consult the
                                 Telegram chat. Dozens of skilled designers from
-                                the BNZ (Benzene) group are happy to do design
+                                the BNZ (Delocalised) group are happy to do design
                                 work for you!
                                 <br />
                                 <br />
                                 The BNZ logo is licensed under Fair Use. You may
-                                not use it to advertise BENZENE.win without l
+                                not use it to advertise Delocalised.win without l
                                 permission. You may not generate profit for what
                                 mainly consists of the BNZ logo. You may not
                                 create your own versions of the logo.
@@ -86,18 +86,18 @@ const DownloadCreativeAssets = () => {
                     <h3 className="font-bold text-2xl md:text-[40px] leading-[48.1px] text-center xl:text-left">
                         Stylization & spelling
                         <br />
-                        <span className="text-primary">BENZENE.win</span>
+                        <span className="text-primary">Delocalised.win</span>
                     </h3>
                     <div className="my-6 xl:my-12 w-full h-[2px] bg-linear"></div>
                     <p className="desc text-center xl:text-left">
-                        BENZENE.win : Writing &quot;BENZENE.win&quot; is
+                        Delocalised.win : Writing &quot;Delocalised.win&quot; is
                         superior to &quot;#BNZ&quot; or &quot;$BNZ&quot; (for
                         example on Twitter). It is better to direct users to the
                         website instead of the hashtag.
                         <br />
                         <br />
                         For any kind of merchandise or advertisement always
-                        write &quot;BENZENE.win&quot; instead of
+                        write &quot;Delocalised.win&quot; instead of
                         &quot;BNZ&quot;. <br />
                         <br />
                         The currency is called &quot;BNZ&quot; with the ticker
@@ -108,7 +108,7 @@ const DownloadCreativeAssets = () => {
                         (capitalize it and write &quot;BNZ&quot;), &quot;BNZ
                         coin&quot;, &quot;BNZ token&quot; or &quot;BNZ
                         crypto&quot;. For marketing, writing etc. use
-                        &quot;BENZENE.win&quot; not &quot;BNZ&quot;.
+                        &quot;Delocalised.win&quot; not &quot;BNZ&quot;.
                         <br />
                         <br />
                         BNZ literally is an aromatic structure. This means

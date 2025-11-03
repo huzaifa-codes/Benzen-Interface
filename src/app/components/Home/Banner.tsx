@@ -40,13 +40,13 @@
         </div>
         <Image
           src={Banner}
-          alt='Benzene banner'
+          alt='Delocalised banner'
           quality={100}
           className='hidden md:block md:h-[500px] lg:h-[900px] object-cover'
         />
         <Image
           src={MobileBanner}
-          alt='Benzene banner'
+          alt='Delocalised banner'
           quality={100}
           className='block md:hidden object-cover w-full h-[674px]'
         />

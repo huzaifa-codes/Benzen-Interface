@@ -52,11 +52,10 @@ const Header = () => {
                 <Link href="/">
                     <Image
                         src={Logo}
-                        width={180}
                         alt="Atom logo"
                         priority
                         quality={100}
-                        className="w-[180px] h-[60px]"
+                        className="w-[195px] h-[60px]"
                     />
                 </Link>
                 <div className="lg:hidden flex-1"></div>

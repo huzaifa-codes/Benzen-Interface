@@ -37,7 +37,7 @@ const PeerToPeerAromatic = () => {
             gain for you is the ability to purchase artwork on our website.
             Moreover, another main goal is to bring more people education in the
             crypto community. Using our website you can begin to understand
-            organic chemistry. To put it blunt: &quot;Benzene is an educational
+            organic chemistry. To put it blunt: &quot;Delocalised is an educational
             tool&quot;. We are donating 100% of profits from patents to improve
             educational standards. BNZ attempts to cover all of the ground to
             understand volatile organic compounds, BNZ has also provided

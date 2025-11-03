@@ -18,7 +18,7 @@ export default function Home() {
       <Chemical />
       <Reason />
       <Questions />
-      <PeerToPeerAromatic />
+      {/* <PeerToPeerAromatic /> */}
       <BnzStrange />
       <BnzStrangeMobile />
       <Transaction />

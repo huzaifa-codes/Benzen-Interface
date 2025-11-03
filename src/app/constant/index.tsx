@@ -159,12 +159,12 @@ export const BTN_GROUP = [
 ];
 export const CARDS: ICardProps[] = [
     {
-        title: 'Is delocalised similar to decentralised?',
+        title: 'Is Benzene similar to decentralised?',
         children: (
             <p>
                 Yes. Both have planning and decision making distributed away
                 from central authority/ compound. In fact, Benzene is slightly
-                more stable with a delocalised electron cloud but still there
+                more stable with a Benzene electron cloud but still there
                 are fluctuations in enthalpy change. Enthalpy change (ΔH) is the
                 amount of heat energy transferred during a chemical reaction at
                 constant pressure.
@@ -241,7 +241,7 @@ export const CARDS: ICardProps[] = [
                 includes listing on CoinMarketCap / Coingecko etc ,and getting
                 $BNZ trending on Twitter, while step two includes listing on
                 centralized exchanges (CEXs) and step three includes “tier 1”
-                exchange listings and what the team calls the “benzene ring”.
+                exchange listings and what the team calls the “Benzene ring”.
             </p>
         ),
     },
@@ -299,12 +299,12 @@ export const CARDS: ICardProps[] = [
                     Benzene is an aromatic and one of the 20 most sought-after
                     base chemicals. It is available naturally, but due to high
                     extraction and logistical costs, it is not preferred. For
-                    over a century, industrial benzene has been produced from
+                    over a century, industrial Benzene has been produced from
                     naphtha through the Oil to Chemicals (O2C) method. This
                     involves the distillation of crude oil, which creates
                     fractions based on boiling points, one of which is naphtha —
                     a crucial feedstock for producing aromatic hydrocarbons like
-                    toluene and benzene.
+                    toluene and Benzene.
                     <br />
                     <br />
                     It is estimated that by 2029, the crude oil demand would
@@ -319,7 +319,7 @@ export const CARDS: ICardProps[] = [
                     In the whitepaper we discuss how we can improve the atom
                     economy of crude oil by using a more efficient catalyst to
                     produce a better approach to producing petrochemical
-                    benzene.
+                    Benzene.
                     <br />
                     <br />
                     However, it’s worth mentioning here BNZ is a utility and you
@@ -464,7 +464,7 @@ const REACTANT_DATA = [
         product: 'Acetamonophen',
     },
     {
-        reactant: 'Isobutylbenzene',
+        reactant: 'IsobutylBenzene',
         product: 'Ibuprofen',
     },
     {
@@ -527,7 +527,7 @@ export const BNZ_FEATURES = [
         content: (
             <div>
                 <p className="font-semibold text-base mb-4 text-white">
-                    As seen below, BNZ is described as a benzene ring.
+                    As seen below, BNZ is described as a Benzene ring.
                 </p>
                 <div className="p-2 rounded-[24px] bg-[rgba(0,0,0,0.04)] mb-4">
                     <Table>
@@ -635,9 +635,9 @@ export const HOWITWORK_QUESTIONS = [
                     <br />
                     The gradient of the logo has the maximum contrast of green.
                     On coin ranking sites the hexagon represent growth, up and
-                    to the right. The hexagon logo is the benzene formula that
+                    to the right. The hexagon logo is the Benzene formula that
                     is the reactant of paracetamol and similar reactant
-                    isobutylbenzene for ibuprofen and 2- hydroxybenzoic acid for
+                    isobutylBenzene for ibuprofen and 2- hydroxybenzoic acid for
                     aspirin.
                 </p>
                 <Link href="/download-creative-assets">
@@ -755,12 +755,12 @@ export const CHEMISTRY_CARDS = [
 ];
 export const CONCEPTS = [
     {
-        title: `BENZENE Ethereum network`,
+        title: `Benzene Ethereum network`,
         children: (
             <p className="desc">
-                thereum is the largest blockchain network BNZ (BENZENE) and BTC
+                thereum is the largest blockchain network BNZ (Benzene) and BTC
                 (Bitcoin) are on. You can think of the starting materials
-                (reactants) in crypto as BENZENE or Bitcoin.
+                (reactants) in crypto as Benzene or Bitcoin.
             </p>
         ),
     },
@@ -922,9 +922,9 @@ export const ATOM_QUESTIONS = [
             <>
                 <p className="mb-4 desc">
                     The process to produce paracetamol (acetaminophen) can be
-                    many methods including the , Nitration of chlorobenzene (38%
+                    many methods including the , Nitration of chloroBenzene (38%
                     atom economy) Nitration of Phenol (54% atom economy)
-                    Reduction of Nitrobenzene (52% atom economy) or the
+                    Reduction of NitroBenzene (52% atom economy) or the
                     Hoechst-Celanese (57% atom economy). This is adapted from
                     the &quot;royal college of chemistry&quot; paracetamol
                     synthesis & atom economy.
@@ -954,11 +954,11 @@ export const ATOM_QUESTIONS = [
                 <p className="mt-4 mb-8 desc">
                     Benzene is the starting material for acetaminophen
                     (paracetamol). Worth pointing out because BNZ is a reactant.
-                    Here is more information on retrieving benzene from some of
+                    Here is more information on retrieving Benzene from some of
                     the more advanced steps in the acetaminophen synthesis.
                     <br />
                     <br />
-                    We are currently conducting research into recovering benzene
+                    We are currently conducting research into recovering Benzene
                     from acetaminophen and plan to find a higher atom economy
                     for the compound. Currently some research into the subject
                     is shared by{' '}
@@ -968,8 +968,8 @@ export const ATOM_QUESTIONS = [
                     . Green Chemistry: Step Synthesis of Acetaminophen.
                     <br />
                     <br />
-                    Moreover, phenol route, p-nitrochlorobenzene route,
-                    nitrobenzene route, Hoechst-Celanese process
+                    Moreover, phenol route, p-nitrochloroBenzene route,
+                    nitroBenzene route, Hoechst-Celanese process
                     (p-Hydroxyacetophene hydrazine route.
                     <br />
                     <br />
@@ -1508,7 +1508,7 @@ export const TERMS = [
             <p className="desc !text-lg">
                 Please read our{' '}
                 <Link
-                    href="https://www.benzene.win/privacy"
+                    href="https://www.Benzene.win/privacy"
                     className="text-primary"
                 >
                     Privacy Policy.

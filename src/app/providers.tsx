@@ -23,7 +23,7 @@ export const chains: { [key in ChainId]: Chain } = {
 };
 
 export const config = getDefaultConfig({
-  appName: "BENZENE",
+  appName: "Delocalised",
   projectId: "48de86f405dd9484980881efe3514e92",
   chains: [chains[DEFAULT_CHAIN_ID]],
   ssr: true,
