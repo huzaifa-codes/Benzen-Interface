@@ -55,7 +55,7 @@ const Header = () => {
                         alt="Atom logo"
                         priority
                         quality={100}
-                        className="w-[195px] h-[60px]"
+                        className="w-[150px] h-[50px]  md:w-[195px] md:h-[60px]"
                     />
                 </Link>
                 <div className="lg:hidden flex-1"></div>
