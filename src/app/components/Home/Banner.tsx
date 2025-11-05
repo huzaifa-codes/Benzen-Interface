@@ -21,7 +21,7 @@
     return (
       <section id='banner' className='relative'>
         <div className='absolute section top-1/4 md:top-10 lg:top-[120px] left-1/2 -translate-x-1/2 w-full flex flex-col items-center gap-4 md:gap-6'>
-          <h1 className='font-bold text-2xl md:text-[20px] lg:text-[45px] text-center text-white lg:leading-[66.5px]'>
+          <h1 className='font-bold text-[20px] sm:text-[23px] md:text-[25px] lg:text-[45px] text-center text-white lg:leading-[66.5px]'>
             Blockchain Atom Economy.
             <br />
             Deflationary model
