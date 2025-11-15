@@ -288,61 +288,7 @@ export const CARDS: ICardProps[] = [
             </p>
         ),
     },
-    {
-        title: 'Where is the whitepaper?',
-        children: (
-            <>
-                <p className="mb-8">
-                    Here is a synopsis of the whitepaper.
-                    <br />
-                    <br />
-                    Benzene is an aromatic and one of the 20 most sought-after
-                    base chemicals. It is available naturally, but due to high
-                    extraction and logistical costs, it is not preferred. For
-                    over a century, industrial Benzene has been produced from
-                    naphtha through the Oil to Chemicals (O2C) method. This
-                    involves the distillation of crude oil, which creates
-                    fractions based on boiling points, one of which is naphtha —
-                    a crucial feedstock for producing aromatic hydrocarbons like
-                    toluene and Benzene.
-                    <br />
-                    <br />
-                    It is estimated that by 2029, the crude oil demand would
-                    peak and there would be a need for output optimization. The
-                    R&D BNZ aims to carry out in this area could generate high
-                    revenues through patents, of which 10% of the profits from
-                    the patents created would be given to charity to improve
-                    education. The sustainability or the atom economy can be
-                    improved with a reusable catalyst.
-                    <br />
-                    <br />
-                    In the whitepaper we discuss how we can improve the atom
-                    economy of crude oil by using a more efficient catalyst to
-                    produce a better approach to producing petrochemical
-                    Benzene.
-                    <br />
-                    <br />
-                    However, it’s worth mentioning here BNZ is a utility and you
-                    will derive no benefit from the research paper, the paper is
-                    for only academic purposes to improve specifically chemists
-                    understanding of Catalysts. BNZ’s main function is the
-                    services provided such as the ability to purchase our NFT
-                    collection called Ouroboros, which symbolizes in alchemical
-                    traditions as the constant battle between creation and
-                    destruction in the pursuit of wisdom and knowledge. The
-                    information the ring share as a community overturns academia
-                    because we are providing education to everyone. Benzene can
-                    be the first step in understanding Organic Chemistry.
-                </p>
-                <Link href="/BNZWhitepaper.pdf" target="_blank">
-                    <OutlineButton
-                        btnClassName="hover:scale-100"
-                        label="Whitepaper"
-                    />
-                </Link>
-            </>
-        ),
-    },
+    
 ];
 export const TRANSACTION1 = [
     {
