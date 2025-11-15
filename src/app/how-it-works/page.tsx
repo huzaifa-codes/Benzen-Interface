@@ -102,7 +102,7 @@ const HowItWork = () => {
         <h3 className="text-center text-2xl md:text-[40px] font-bold mb-6">
           Any Questions? <span className="text-primary">Find Here</span>
         </h3>
-        <p className="max-w-[551px] mx-auto mb-12">
+        <p className="max-w-[551px] text-center mx-auto mb-12">
           Find out key information about Delocalised — including its natural presence in forest fires, volcanoes, crude oil, gasoline, and even cigarette smoke.
         </p>
         <div className="flex flex-col gap-4">
