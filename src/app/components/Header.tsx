@@ -49,15 +49,16 @@ const Header = () => {
     return (
         <header id="header" className="sticky top-0 z-[10] bg-white">
             <div className="px-5 md:pl-10 lg:px-6 py-3 xl:px-[80px] st:px-[120px] xl:py-6 flex lg:gap-6 xl:gap-10 items-center justify-between mx-auto max-w-[1440px]">
-                <Link href="/">
-                    <Image
-                        src={Logo}
-                        alt="Atom logo"
-                        priority
-                        quality={100}
-                        className="w-[180px] h-[55px]  md:w-[195px] md:h-[60px]"
-                    />
-                </Link>
+               <Link href="/" className="flex items-center">
+    <Image
+        src={Logo}
+        alt="Delocalised Logo"
+        priority
+        quality={100}
+        className="h-[60px] w-auto object-contain select-none"
+    />
+</Link>
+
                 <div className="lg:hidden flex-1"></div>
                 <Popover onOpenChange={(open) => setIsOpen(open)}>
                     <PopoverTrigger asChild>
