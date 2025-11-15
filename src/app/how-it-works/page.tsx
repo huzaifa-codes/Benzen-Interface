@@ -114,17 +114,28 @@ const HowItWork = () => {
 
       {/* Section 6: Rewards */}
       <section className="p-6 xl:px-[20px] xl:py-40">
-        <div className="bg-linear rounded-primary lg:h-[320px] w-full relative px-12 py-12 lg:py-[64px] flex flex-col items-center">
-          <h3 className="text-white text-3xl lg:text-[56px] font-bold mb-4 text-center">
-            BNZ rewards common sense
-          </h3>
-          <p className="text-xl font-medium lg:max-w-[782px] text-white text-center">
-            You are completely responsible for your decisions. Always read disclaimers, do your own research, and never expect profit from others' work.
-            BNZ exists to promote rational thought, education, and awareness — not speculation.
-          </p>
-          <Image src={Slice} alt="BNZ background" className="absolute inset-0 w-full h-full object-cover" />
-        </div>
-      </section>
+  <div className="bg-linear rounded-primary lg:h-[320px] w-full relative flex flex-col items-center 
+                  px-12 py-20 lg:py-[100px]"> 
+    {/* ↑ increased padding to push text downward */}
+
+    <h3 className="text-white text-3xl lg:text-[56px] font-bold mb-4 text-center relative z-10">
+      BNZ rewards common sense
+    </h3>
+
+    <p className="text-xl font-medium lg:max-w-[782px] text-white text-center relative z-10">
+      You are completely responsible for your decisions. Always read disclaimers, do your own research,
+      and never expect profit from others' work. BNZ exists to promote rational thought,
+      education, and awareness — not speculation.
+    </p>
+
+    <Image
+      src={Slice}
+      alt="BNZ background"
+      className="absolute inset-0 w-full h-full object-cover z-0"
+    />
+  </div>
+</section>
+
 
       {/* Section 7: Transaction vs Reaction */}
       <section className="mb-20 px-6 lg:px-0">
