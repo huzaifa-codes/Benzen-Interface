@@ -1,69 +1,46 @@
-'use client';
+"use client";
 
-import PageTitle from 'app/components/PageTitle';
-import BigNumber from 'bignumber.js';
-import { useMemo, useState } from 'react';
-import { BIG_TEN } from 'utils/bignumber';
-import { useAccount } from 'wagmi';
-import NFTCard from '../components/MintNFT/NFTCard';
-import { OUROBORO_NFT } from '../constant';
+import Image from "next/image";
 
-const MintNFT = () => {
-    const { address: account } = useAccount();
-    const [loadingApprove, setLoadingApprove] = useState<boolean>(false);
-    const [loadingBuy, setLoadingBuy] = useState<{
-        loading: boolean;
-        id: number;
-    }>({
-        loading: false,
-        id: 0,
-    });
-
-    const renderContent = useMemo(() => {
-        return (
-            <>
-                {OUROBORO_NFT.map((item) => (
-                    <NFTCard
-                        key={item.id}
-                        sale={{
-                            id: item.id,
-                            name: item.label,
-                            price: BigNumber(100).multipliedBy(BIG_TEN.pow(18)),
-                            category: item.category,
-                        }}
-                        connected={!!account}
-                        approve={{
-                            loading: loadingApprove,
-                            setLoading: setLoadingApprove,
-                        }}
-                        buy={{
-                            loading: loadingBuy.loading,
-                            id: loadingBuy.id,
-                            setLoading: setLoadingBuy,
-                        }}
-                    />
-                ))}
-            </>
-        );
-    }, [account, loadingApprove, loadingBuy]);
-
+const NFTCard = ({ sale, connected, approve, buy }) => {
     return (
-        <>
-            <PageTitle title={`Ouroboros NFT's`} />
-            <section className="section">
-                {/*<div className='flex flex-col sm:flex-row justify-between'>*/}
-                {/*    <h3 className='font-bold text-2xl md:text-[40px] leading-[48.1px]'>Live NFT</h3>*/}
-                {/*    <div className='flex items-center gap-2'>*/}
-                {/*        <ConnectButton accountStatus='address' />*/}
-                {/*    </div>*/}
-                {/*</div>*/}
-                {/*<div className='my-6 xl:my-12 w-full h-[2px] bg-linear'></div>*/}
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 grid-cols-1">
-                    {renderContent}
-                </div>
-            </section>
-        </>
+        <div className="bg-[#F4F7EA] rounded-2xl p-5 shadow-sm border border-[#e6e6e6]">
+            
+            {/* Image Box */}
+            <div className="w-full aspect-square relative rounded-xl overflow-hidden">
+                <Image
+                    src={`/nft/${sale.id}.png`} 
+                    alt={sale.name}
+                    fill
+                    className="object-contain p-4"
+                />
+            </div>
+
+            {/* Title & Tag */}
+            <div className="flex justify-between items-center mt-4">
+                <h2 className="font-semibold text-xl">{sale.name}</h2>
+                <span className="border border-green-400 text-green-600 rounded-full px-3 py-1 text-sm">
+                    #{sale.category}
+                </span>
+            </div>
+
+            {/* Price */}
+            <p className="text-lg font-semibold mt-1">
+                100 BNZ
+            </p>
+            <p className="text-gray-500 text-sm">Creator Earnings 0%</p>
+
+            {/* Buttons */}
+            <div className="flex justify-between mt-4 gap-3">
+                <button className="flex-1 py-3 bg-gradient-to-r from-green-500 to-green-300 text-white font-semibold rounded-xl">
+                    Connect Wallet
+                </button>
+                <button className="flex-1 py-3 border border-green-500 text-green-600 font-semibold rounded-xl">
+                    Add BNZ
+                </button>
+            </div>
+        </div>
     );
 };
 
-export default MintNFT;
+export default NFTCard;
