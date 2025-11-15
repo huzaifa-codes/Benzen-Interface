@@ -33,6 +33,34 @@ const HowItWork = () => {
       {/* Section 1: BNZ Concept with Chart */}
       <section className="section">
         {/* Keep the Chart Section */}
+                <Article
+          title={
+            <>
+              <span className="text-primary">BNZ</span> enables you to buy coins <br className="hidden md:inline" />
+              while being deflationary.
+            </>
+          }
+          content1={
+            <article>
+              <p className="desc whitespace-normal xl:w-[588px]">
+                BNZ (Delocalised) represents a deflationary model inspired by natural and industrial processes of balance and efficiency.
+                It is built around the concept of <strong>Atom Economy</strong> — maximizing the utility of every input while minimizing waste.
+                <br />
+                <br />
+                In traditional systems, inefficiency and intermediaries lead to loss of value. BNZ removes these inefficiencies using a peer-to-peer mechanism that replaces centralized middlemen.
+                It promotes knowledge, education, and innovation — not profit-sharing or speculative profit from others' work.
+                All proceeds from patented innovations will go to charities improving education and research accessibility.
+              </p>
+            </article>
+          }
+          content2={
+            <article className="desc xl:w-[588px]">
+              Delocalised (BNZ) itself is not a pharmaceutical or financial product — it’s an educational and conceptual link between chemistry, materials science, and sustainable economic design.
+              The chart below represents the <strong>deflationary</strong> nature of BNZ, showing how value can be preserved through balanced reactions and efficient systems.
+            </article>
+          }
+        />
+
         <div className="bg-primary xl:px-[123px] rounded-secondary mt-12">
           <Image src={Deflationary} alt="Deflationary" className="w-full h-auto" />
         </div>
