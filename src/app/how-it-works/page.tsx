@@ -49,7 +49,7 @@ const HowItWork = () => {
                 <br />
                 In traditional systems, inefficiency and intermediaries lead to loss of value. BNZ removes these inefficiencies using a peer-to-peer mechanism that replaces centralized middlemen.
                 It promotes knowledge, education, and innovation — not profit-sharing or speculative profit from others' work.
-                All proceeds from patented innovations will go to charities improving education and research accessibility.
+               
               </p>
             </article>
           }
