@@ -48,7 +48,7 @@ const Reason = () => {
                 poster={DelocalisedVideo.src}
             />
 
-            <div className="flex justify-center items-center gap-3 flex-wrap">
+            <div className="flex justify-center items-center gap-3 mt-7 sm:mt-2 flex-wrap">
                 {BTN_GROUP.map((btn) => (
                     <Link href={btn.link} target="_blank" key={btn.label}>
                         <OutlineButton
