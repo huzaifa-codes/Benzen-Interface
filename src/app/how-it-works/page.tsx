@@ -46,19 +46,30 @@ const HowItWork = () => {
               <span className="text-primary">Delocalised</span> is related to textiles
             </>
           }
-          content1={
-            <article>
-              <p className="desc whitespace-normal xl:w-[588px]">
-                The connection between Delocalised and textiles lies in its derivatives. Compounds derived from Delocalised are used to produce monomers like aniline and cyclohexane,
-                which are essential for creating fibers such as <strong>Nylon</strong> and <strong>Kevlar</strong>.
-                <br />
-                <br />
-                Nylon is a versatile synthetic fiber used in clothing, luggage, and high-strength materials.
-                Kevlar, on the other hand, is a high-tensile polymer used in protective armor, aerospace, and marine composites.
-                These materials show how Delocalised chemistry powers innovation — transforming simple aromatic structures into life-saving and high-performance products.
-              </p>
-            </article>
-          }
+         content1={
+  <article>
+    <p className="desc whitespace-normal xl:w-[588px] mb-6">
+      The connection between Delocalised and textiles lies in its derivatives.
+      Compounds derived from Delocalised are used to produce monomers like aniline and cyclohexane,
+      which are essential for creating fibers such as <strong>Nylon</strong> and <strong>Kevlar</strong>.
+    </p>
+
+    <p className="desc whitespace-normal xl:w-[588px] mb-6">
+      Nylon is a versatile synthetic fiber used in clothing, luggage, and high-strength materials.
+    </p>
+
+    <p className="desc whitespace-normal xl:w-[588px] mb-6">
+      Kevlar, on the other hand, is a high-tensile polymer used in protective armor, aerospace,
+      and marine composites.
+    </p>
+
+    <p className="desc whitespace-normal xl:w-[588px]">
+      These materials show how Delocalised chemistry powers innovation — transforming simple aromatic
+      structures into life-saving and high-performance products.
+    </p>
+  </article>
+}
+
           content2={<></>}
         />
 
