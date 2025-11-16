@@ -20,7 +20,7 @@
 
     return (
       <section id='banner' className='relative'>
-       <div className='absolute section top-[30%] md:top-[6%] lg:top-[70px] left-1/2 -translate-x-1/2 w-full flex flex-col items-center gap-4 md:gap-6'>
+       <div className='absolute section top-[50%] md:top-[6%] lg:top-[70px] left-1/2 -translate-x-1/2 w-full flex flex-col items-center gap-4 md:gap-6'>
   <h1 className='font-bold text-[20px] sm:text-[23px] md:text-[25px] lg:text-[45px] text-center text-white lg:leading-[66.5px]'>
     Blockchain Atom Economy.
     <br />
