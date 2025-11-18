@@ -2,7 +2,6 @@
 
 import React from 'react'
 import Image from 'next/image'
-
 import PageTitle from '../components/PageTitle'
 import MoleculeDetail from '../components/MoleculeDetail'
 import Article from '../components/Article'
