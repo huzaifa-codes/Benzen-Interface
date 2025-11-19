@@ -22,7 +22,7 @@ const Footer = () => {
                     <div className='flex justify-end md:mt-6 md:mr-0 mr-2'>
                         <ul className='flex gap-[33px]'>
                             <li>
-                                <Link href='https://www.reddit.com/r/BNZcrypto/s/2elKDU9llX'>
+                                <Link href=' https://www.reddit.com/r/BNZcurrency/'>
                                     <Image src={Media} alt='Media' />
                                 </Link>
                             </li>
