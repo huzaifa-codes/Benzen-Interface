@@ -44,7 +44,7 @@ const Reason = () => {
                 }
             />
             <Video
-                url="https://m.youtube.com/watch?v=OuplBrmF81k"
+                url="https://youtu.be/2o-G0pAA1PU?si=4UXgR8RlWlxsKdCo"
                 poster={DelocalisedVideo.src}
             />
 

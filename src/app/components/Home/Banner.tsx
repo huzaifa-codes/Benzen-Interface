@@ -26,14 +26,12 @@
     <br />
     Deflationary model
   </h1>
-
-  <p className='text-sm md:text-base font-normal text-white text-center lg:leading-6 w-full max-w-[500px] mx-auto'>
-  With BNZ, we bridge the gap 
+<p className='text-sm md:text-base font-normal text-white text-center lg:leading-6 w-full max-w-[500px] mx-auto whitespace-nowrap'>
+  With BNZ, we bridge the gap between crypto
   <br />
-  between crypto and
-  <br />
-  chemistry.
+  and chemistry.
 </p>
+
 
   <Button
     className='py-4 h-auto px-[45px] text-base md:py-2 md:px-6 bg-white text-[#B4D249] hover:text-white rounded-[50px] md:text-base font-bold hover:bg-linear'
