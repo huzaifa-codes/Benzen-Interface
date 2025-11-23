@@ -114,8 +114,8 @@ const HowItWork = () => {
 
       {/* Section 3: Video */}
       <section className="section">
-        <Video poster={FinalVideo.src} url="https://youtu.be/fCLwNqdWsYs" className="md:hidden block" />
-        <Video poster={FinalVideoDesktop.src} url="https://youtu.be/fCLwNqdWsYs" className="hidden md:block" />
+        <Video poster={FinalVideo.src} url="https://youtu.be/ooKUe03iIO4" className="md:hidden block" />
+        <Video poster={FinalVideoDesktop.src} url="https://youtu.be/ooKUe03iIO4" className="hidden md:block" />
         <div className="flex justify-center items-center gap-3 flex-wrap mt-6">
           {BTN_GROUP.map((btn) => (
             <OutlineButton key={btn.label} label={btn.label} className="font-bold" onClick={() => router.push(btn.link)} />

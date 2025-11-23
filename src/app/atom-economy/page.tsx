@@ -12,7 +12,8 @@ import Synthesising from 'asset/img/synthesising-aspirin.png'
 import KeyFact from 'asset/img/key-fact.png'
 
 import { ATOM_QUESTIONS } from '../constant'
-
+import Video from 'app/components/Video'
+ 
 const AtomEconomy = () => {
   return (
     <>
@@ -37,6 +38,9 @@ const AtomEconomy = () => {
           }
         />
       </section>
+
+  
+
 
       {/* Section: Green Chemistry & Atom Economy */}
       <section className="section">
