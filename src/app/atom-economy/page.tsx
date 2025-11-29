@@ -102,7 +102,7 @@ const AtomEconomy = () => {
           content2={
             <article className="desc xl:w-[588px]">
               The by-product, acetic acid, can still be reused or sold for other chemical processes,
-              further improving overall material efficiency.
+              further improving overall material efficiency
             </article>
           }
         />
